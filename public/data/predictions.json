@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T11:08:40.980142Z",
+  "generated_at_utc": "2026-12-16T06:46:42.099804Z",
   "model_version": "v10_p3_capacity_full_weather_scarcity",
   "forecast_horizon_hours": 168,
   "zones": [
@@ -7,1180 +7,1180 @@
       "zone": "NL",
       "points": [
         {
-          "timestamp_utc": "2026-12-15T01:00:00Z",
-          "predicted_price_eur_mwh": 106.055,
-          "negative_probability": 0.03715,
-          "p10": 74.514,
-          "p90": 130.741
-        },
-        {
-          "timestamp_utc": "2026-12-15T02:00:00Z",
-          "predicted_price_eur_mwh": 103.223,
-          "negative_probability": 0.04889,
-          "p10": 72.722,
-          "p90": 125.629
-        },
-        {
-          "timestamp_utc": "2026-12-15T03:00:00Z",
-          "predicted_price_eur_mwh": 103.205,
-          "negative_probability": 0.07694,
-          "p10": 69.396,
-          "p90": 125.157
-        },
-        {
-          "timestamp_utc": "2026-12-15T04:00:00Z",
-          "predicted_price_eur_mwh": 103.205,
-          "negative_probability": 0.07102,
-          "p10": 71.182,
-          "p90": 124.958
-        },
-        {
-          "timestamp_utc": "2026-12-15T05:00:00Z",
-          "predicted_price_eur_mwh": 106.821,
-          "negative_probability": 0.05406,
-          "p10": 78.726,
-          "p90": 128.249
-        },
-        {
-          "timestamp_utc": "2026-12-15T06:00:00Z",
-          "predicted_price_eur_mwh": 111.184,
-          "negative_probability": 0.0429,
-          "p10": 87.044,
-          "p90": 132.138
-        },
-        {
-          "timestamp_utc": "2026-12-15T07:00:00Z",
-          "predicted_price_eur_mwh": 120.507,
-          "negative_probability": 0.02718,
-          "p10": 95.326,
-          "p90": 143.67
-        },
-        {
-          "timestamp_utc": "2026-12-15T08:00:00Z",
-          "predicted_price_eur_mwh": 126.642,
-          "negative_probability": 0.01951,
-          "p10": 101.119,
-          "p90": 153.088
-        },
-        {
-          "timestamp_utc": "2026-12-15T09:00:00Z",
-          "predicted_price_eur_mwh": 130.779,
-          "negative_probability": 0.01608,
-          "p10": 104.267,
-          "p90": 159.379
-        },
-        {
-          "timestamp_utc": "2026-12-15T10:00:00Z",
-          "predicted_price_eur_mwh": 131.468,
-          "negative_probability": 0.01612,
-          "p10": 104.678,
-          "p90": 159.918
-        },
-        {
-          "timestamp_utc": "2026-12-15T11:00:00Z",
-          "predicted_price_eur_mwh": 132.284,
-          "negative_probability": 0.01575,
-          "p10": 104.405,
-          "p90": 160.537
-        },
-        {
-          "timestamp_utc": "2026-12-15T12:00:00Z",
-          "predicted_price_eur_mwh": 133.027,
-          "negative_probability": 0.01536,
-          "p10": 106.0,
-          "p90": 161.725
-        },
-        {
-          "timestamp_utc": "2026-12-15T13:00:00Z",
-          "predicted_price_eur_mwh": 136.651,
-          "negative_probability": 0.01279,
-          "p10": 108.712,
-          "p90": 167.057
-        },
-        {
-          "timestamp_utc": "2026-12-15T14:00:00Z",
-          "predicted_price_eur_mwh": 142.604,
-          "negative_probability": 0.00859,
-          "p10": 113.447,
-          "p90": 175.949
-        },
-        {
-          "timestamp_utc": "2026-12-15T15:00:00Z",
-          "predicted_price_eur_mwh": 147.818,
-          "negative_probability": 0.00522,
-          "p10": 116.225,
-          "p90": 183.79
-        },
-        {
-          "timestamp_utc": "2026-12-15T16:00:00Z",
-          "predicted_price_eur_mwh": 149.201,
-          "negative_probability": 0.00419,
-          "p10": 117.403,
-          "p90": 185.68
-        },
-        {
-          "timestamp_utc": "2026-12-15T17:00:00Z",
-          "predicted_price_eur_mwh": 145.462,
-          "negative_probability": 0.00446,
-          "p10": 113.793,
-          "p90": 179.744
-        },
-        {
-          "timestamp_utc": "2026-12-15T18:00:00Z",
-          "predicted_price_eur_mwh": 140.764,
-          "negative_probability": 0.00466,
-          "p10": 110.615,
-          "p90": 171.339
-        },
-        {
-          "timestamp_utc": "2026-12-15T19:00:00Z",
-          "predicted_price_eur_mwh": 135.745,
-          "negative_probability": 0.0057,
-          "p10": 107.025,
-          "p90": 163.317
-        },
-        {
-          "timestamp_utc": "2026-12-15T20:00:00Z",
-          "predicted_price_eur_mwh": 129.008,
-          "negative_probability": 0.00854,
-          "p10": 102.077,
-          "p90": 155.161
-        },
-        {
-          "timestamp_utc": "2026-12-15T21:00:00Z",
-          "predicted_price_eur_mwh": 126.129,
-          "negative_probability": 0.0104,
-          "p10": 98.598,
-          "p90": 149.647
-        },
-        {
-          "timestamp_utc": "2026-12-15T22:00:00Z",
-          "predicted_price_eur_mwh": 121.701,
-          "negative_probability": 0.01405,
-          "p10": 94.512,
-          "p90": 144.168
-        },
-        {
-          "timestamp_utc": "2026-12-15T23:00:00Z",
-          "predicted_price_eur_mwh": 119.043,
-          "negative_probability": 0.01684,
-          "p10": 91.761,
-          "p90": 141.25
-        },
-        {
-          "timestamp_utc": "2026-12-16T00:00:00Z",
-          "predicted_price_eur_mwh": 118.189,
-          "negative_probability": 0.01897,
-          "p10": 91.042,
-          "p90": 139.629
-        },
-        {
           "timestamp_utc": "2026-12-16T01:00:00Z",
-          "predicted_price_eur_mwh": 118.132,
-          "negative_probability": 0.02037,
-          "p10": 92.509,
-          "p90": 139.098
+          "predicted_price_eur_mwh": 111.068,
+          "negative_probability": 0.01708,
+          "p10": 87.572,
+          "p90": 132.015
         },
         {
           "timestamp_utc": "2026-12-16T02:00:00Z",
-          "predicted_price_eur_mwh": 116.754,
-          "negative_probability": 0.02101,
-          "p10": 91.237,
-          "p90": 137.743
+          "predicted_price_eur_mwh": 109.243,
+          "negative_probability": 0.0182,
+          "p10": 86.534,
+          "p90": 128.159
         },
         {
           "timestamp_utc": "2026-12-16T03:00:00Z",
-          "predicted_price_eur_mwh": 117.612,
-          "negative_probability": 0.02129,
-          "p10": 93.509,
-          "p90": 138.578
+          "predicted_price_eur_mwh": 108.131,
+          "negative_probability": 0.02556,
+          "p10": 85.857,
+          "p90": 127.23
         },
         {
           "timestamp_utc": "2026-12-16T04:00:00Z",
-          "predicted_price_eur_mwh": 119.355,
-          "negative_probability": 0.01704,
-          "p10": 93.796,
-          "p90": 141.263
+          "predicted_price_eur_mwh": 109.391,
+          "negative_probability": 0.0205,
+          "p10": 88.299,
+          "p90": 127.492
         },
         {
           "timestamp_utc": "2026-12-16T05:00:00Z",
-          "predicted_price_eur_mwh": 121.817,
-          "negative_probability": 0.01489,
-          "p10": 96.809,
-          "p90": 144.516
+          "predicted_price_eur_mwh": 115.912,
+          "negative_probability": 0.0135,
+          "p10": 94.054,
+          "p90": 135.401
         },
         {
           "timestamp_utc": "2026-12-16T06:00:00Z",
-          "predicted_price_eur_mwh": 127.092,
-          "negative_probability": 0.01281,
-          "p10": 102.659,
-          "p90": 152.288
+          "predicted_price_eur_mwh": 119.838,
+          "negative_probability": 0.00992,
+          "p10": 98.145,
+          "p90": 140.67
         },
         {
           "timestamp_utc": "2026-12-16T07:00:00Z",
-          "predicted_price_eur_mwh": 135.433,
-          "negative_probability": 0.00845,
-          "p10": 108.656,
-          "p90": 164.007
+          "predicted_price_eur_mwh": 126.311,
+          "negative_probability": 0.00658,
+          "p10": 103.477,
+          "p90": 149.367
         },
         {
           "timestamp_utc": "2026-12-16T08:00:00Z",
-          "predicted_price_eur_mwh": 141.562,
-          "negative_probability": 0.0066,
-          "p10": 112.432,
-          "p90": 174.658
+          "predicted_price_eur_mwh": 129.551,
+          "negative_probability": 0.00548,
+          "p10": 106.282,
+          "p90": 155.382
         },
         {
           "timestamp_utc": "2026-12-16T09:00:00Z",
-          "predicted_price_eur_mwh": 142.18,
-          "negative_probability": 0.00658,
-          "p10": 111.753,
-          "p90": 175.389
+          "predicted_price_eur_mwh": 129.357,
+          "negative_probability": 0.00602,
+          "p10": 106.2,
+          "p90": 156.355
         },
         {
           "timestamp_utc": "2026-12-16T10:00:00Z",
-          "predicted_price_eur_mwh": 138.694,
-          "negative_probability": 0.00806,
-          "p10": 108.424,
-          "p90": 169.68
+          "predicted_price_eur_mwh": 128.999,
+          "negative_probability": 0.00765,
+          "p10": 103.942,
+          "p90": 153.696
         },
         {
           "timestamp_utc": "2026-12-16T11:00:00Z",
-          "predicted_price_eur_mwh": 130.505,
-          "negative_probability": 0.0114,
-          "p10": 103.734,
-          "p90": 159.947
+          "predicted_price_eur_mwh": 122.477,
+          "negative_probability": 0.0107,
+          "p10": 99.616,
+          "p90": 145.924
         },
         {
           "timestamp_utc": "2026-12-16T12:00:00Z",
-          "predicted_price_eur_mwh": 129.357,
-          "negative_probability": 0.0122,
-          "p10": 103.303,
-          "p90": 157.584
+          "predicted_price_eur_mwh": 121.353,
+          "negative_probability": 0.0114,
+          "p10": 99.691,
+          "p90": 144.882
         },
         {
           "timestamp_utc": "2026-12-16T13:00:00Z",
-          "predicted_price_eur_mwh": 131.266,
-          "negative_probability": 0.01124,
-          "p10": 105.445,
-          "p90": 159.891
+          "predicted_price_eur_mwh": 124.436,
+          "negative_probability": 0.00926,
+          "p10": 102.647,
+          "p90": 148.399
         },
         {
           "timestamp_utc": "2026-12-16T14:00:00Z",
-          "predicted_price_eur_mwh": 137.027,
-          "negative_probability": 0.00791,
-          "p10": 109.798,
-          "p90": 167.703
+          "predicted_price_eur_mwh": 130.379,
+          "negative_probability": 0.00634,
+          "p10": 107.767,
+          "p90": 157.02
         },
         {
           "timestamp_utc": "2026-12-16T15:00:00Z",
-          "predicted_price_eur_mwh": 144.046,
-          "negative_probability": 0.00564,
-          "p10": 114.492,
-          "p90": 178.139
+          "predicted_price_eur_mwh": 137.079,
+          "negative_probability": 0.00462,
+          "p10": 112.249,
+          "p90": 166.38
         },
         {
           "timestamp_utc": "2026-12-16T16:00:00Z",
-          "predicted_price_eur_mwh": 149.165,
-          "negative_probability": 0.00351,
-          "p10": 117.609,
-          "p90": 184.992
+          "predicted_price_eur_mwh": 139.083,
+          "negative_probability": 0.00355,
+          "p10": 112.644,
+          "p90": 169.825
         },
         {
           "timestamp_utc": "2026-12-16T17:00:00Z",
-          "predicted_price_eur_mwh": 143.122,
-          "negative_probability": 0.00401,
-          "p10": 112.548,
-          "p90": 177.41
+          "predicted_price_eur_mwh": 135.761,
+          "negative_probability": 0.00351,
+          "p10": 109.646,
+          "p90": 164.825
         },
         {
           "timestamp_utc": "2026-12-16T18:00:00Z",
-          "predicted_price_eur_mwh": 136.133,
-          "negative_probability": 0.00502,
-          "p10": 107.473,
-          "p90": 167.196
+          "predicted_price_eur_mwh": 129.751,
+          "negative_probability": 0.00437,
+          "p10": 105.294,
+          "p90": 156.96
         },
         {
           "timestamp_utc": "2026-12-16T19:00:00Z",
-          "predicted_price_eur_mwh": 131.613,
-          "negative_probability": 0.00681,
-          "p10": 104.206,
-          "p90": 159.108
+          "predicted_price_eur_mwh": 127.7,
+          "negative_probability": 0.00541,
+          "p10": 103.844,
+          "p90": 152.008
         },
         {
           "timestamp_utc": "2026-12-16T20:00:00Z",
-          "predicted_price_eur_mwh": 127.95,
-          "negative_probability": 0.00852,
-          "p10": 101.339,
-          "p90": 152.987
+          "predicted_price_eur_mwh": 125.271,
+          "negative_probability": 0.00666,
+          "p10": 101.512,
+          "p90": 147.498
         },
         {
           "timestamp_utc": "2026-12-16T21:00:00Z",
-          "predicted_price_eur_mwh": 122.073,
-          "negative_probability": 0.01104,
-          "p10": 97.629,
-          "p90": 147.326
+          "predicted_price_eur_mwh": 120.142,
+          "negative_probability": 0.00811,
+          "p10": 98.016,
+          "p90": 143.255
         },
         {
           "timestamp_utc": "2026-12-16T22:00:00Z",
-          "predicted_price_eur_mwh": 123.606,
-          "negative_probability": 0.01171,
-          "p10": 97.223,
-          "p90": 146.301
+          "predicted_price_eur_mwh": 121.711,
+          "negative_probability": 0.00874,
+          "p10": 97.943,
+          "p90": 142.003
         },
         {
           "timestamp_utc": "2026-12-16T23:00:00Z",
-          "predicted_price_eur_mwh": 120.091,
-          "negative_probability": 0.01384,
-          "p10": 95.118,
-          "p90": 144.193
+          "predicted_price_eur_mwh": 118.031,
+          "negative_probability": 0.01019,
+          "p10": 95.876,
+          "p90": 139.577
         },
         {
           "timestamp_utc": "2026-12-17T00:00:00Z",
-          "predicted_price_eur_mwh": 123.792,
-          "negative_probability": 0.01247,
-          "p10": 96.595,
-          "p90": 146.013
+          "predicted_price_eur_mwh": 121.741,
+          "negative_probability": 0.00906,
+          "p10": 97.382,
+          "p90": 141.248
         },
         {
           "timestamp_utc": "2026-12-17T01:00:00Z",
-          "predicted_price_eur_mwh": 127.778,
-          "negative_probability": 0.01175,
-          "p10": 98.373,
-          "p90": 150.4
+          "predicted_price_eur_mwh": 122.571,
+          "negative_probability": 0.0093,
+          "p10": 96.76,
+          "p90": 141.59
         },
         {
           "timestamp_utc": "2026-12-17T02:00:00Z",
-          "predicted_price_eur_mwh": 131.439,
-          "negative_probability": 0.01012,
-          "p10": 101.418,
-          "p90": 155.508
+          "predicted_price_eur_mwh": 125.379,
+          "negative_probability": 0.00882,
+          "p10": 99.289,
+          "p90": 144.487
         },
         {
           "timestamp_utc": "2026-12-17T03:00:00Z",
-          "predicted_price_eur_mwh": 131.857,
-          "negative_probability": 0.01038,
-          "p10": 103.069,
-          "p90": 156.748
+          "predicted_price_eur_mwh": 125.103,
+          "negative_probability": 0.00884,
+          "p10": 100.716,
+          "p90": 144.631
         },
         {
           "timestamp_utc": "2026-12-17T04:00:00Z",
-          "predicted_price_eur_mwh": 136.853,
-          "negative_probability": 0.00888,
-          "p10": 106.882,
-          "p90": 164.962
+          "predicted_price_eur_mwh": 128.89,
+          "negative_probability": 0.00748,
+          "p10": 103.751,
+          "p90": 149.771
         },
         {
           "timestamp_utc": "2026-12-17T05:00:00Z",
-          "predicted_price_eur_mwh": 142.343,
-          "negative_probability": 0.00461,
-          "p10": 111.509,
-          "p90": 175.318
+          "predicted_price_eur_mwh": 126.773,
+          "negative_probability": 0.00797,
+          "p10": 101.881,
+          "p90": 149.402
         },
         {
           "timestamp_utc": "2026-12-17T06:00:00Z",
-          "predicted_price_eur_mwh": 146.809,
-          "negative_probability": 0.00392,
-          "p10": 114.678,
-          "p90": 183.243
+          "predicted_price_eur_mwh": 138.223,
+          "negative_probability": 0.00372,
+          "p10": 111.203,
+          "p90": 165.432
         },
         {
           "timestamp_utc": "2026-12-17T07:00:00Z",
-          "predicted_price_eur_mwh": 145.295,
-          "negative_probability": 0.00588,
-          "p10": 114.02,
-          "p90": 183.566
+          "predicted_price_eur_mwh": 133.493,
+          "negative_probability": 0.00624,
+          "p10": 109.252,
+          "p90": 161.27
         },
         {
           "timestamp_utc": "2026-12-17T08:00:00Z",
-          "predicted_price_eur_mwh": 160.288,
-          "negative_probability": 0.00259,
-          "p10": 123.627,
-          "p90": 206.525
+          "predicted_price_eur_mwh": 143.038,
+          "negative_probability": 0.00444,
+          "p10": 115.892,
+          "p90": 174.62
         },
         {
           "timestamp_utc": "2026-12-17T09:00:00Z",
-          "predicted_price_eur_mwh": 159.798,
-          "negative_probability": 0.00282,
-          "p10": 123.155,
-          "p90": 205.262
+          "predicted_price_eur_mwh": 145.737,
+          "negative_probability": 0.00415,
+          "p10": 117.365,
+          "p90": 180.338
         },
         {
           "timestamp_utc": "2026-12-17T10:00:00Z",
-          "predicted_price_eur_mwh": 157.597,
-          "negative_probability": 0.00338,
-          "p10": 120.74,
-          "p90": 200.887
+          "predicted_price_eur_mwh": 150.097,
+          "negative_probability": 0.00354,
+          "p10": 118.611,
+          "p90": 186.349
         },
         {
           "timestamp_utc": "2026-12-17T11:00:00Z",
-          "predicted_price_eur_mwh": 151.55,
-          "negative_probability": 0.00521,
-          "p10": 117.284,
-          "p90": 189.891
+          "predicted_price_eur_mwh": 144.825,
+          "negative_probability": 0.00593,
+          "p10": 114.851,
+          "p90": 177.271
         },
         {
           "timestamp_utc": "2026-12-17T12:00:00Z",
-          "predicted_price_eur_mwh": 151.491,
-          "negative_probability": 0.0051,
-          "p10": 116.599,
-          "p90": 190.797
+          "predicted_price_eur_mwh": 145.451,
+          "negative_probability": 0.0049,
+          "p10": 115.624,
+          "p90": 181.743
         },
         {
           "timestamp_utc": "2026-12-17T13:00:00Z",
-          "predicted_price_eur_mwh": 154.382,
-          "negative_probability": 0.00463,
-          "p10": 118.915,
-          "p90": 195.535
+          "predicted_price_eur_mwh": 149.801,
+          "negative_probability": 0.00391,
+          "p10": 118.424,
+          "p90": 189.059
         },
         {
           "timestamp_utc": "2026-12-17T14:00:00Z",
-          "predicted_price_eur_mwh": 161.445,
-          "negative_probability": 0.00251,
-          "p10": 124.463,
-          "p90": 208.22
+          "predicted_price_eur_mwh": 158.024,
+          "negative_probability": 0.00226,
+          "p10": 124.25,
+          "p90": 201.598
         },
         {
           "timestamp_utc": "2026-12-17T15:00:00Z",
-          "predicted_price_eur_mwh": 164.428,
-          "negative_probability": 0.00177,
-          "p10": 127.245,
-          "p90": 213.543
+          "predicted_price_eur_mwh": 161.876,
+          "negative_probability": 0.00139,
+          "p10": 128.257,
+          "p90": 208.227
         },
         {
           "timestamp_utc": "2026-12-17T16:00:00Z",
-          "predicted_price_eur_mwh": 164.955,
-          "negative_probability": 0.00159,
-          "p10": 126.386,
-          "p90": 212.101
+          "predicted_price_eur_mwh": 162.184,
+          "negative_probability": 0.00114,
+          "p10": 127.14,
+          "p90": 206.388
         },
         {
           "timestamp_utc": "2026-12-17T17:00:00Z",
-          "predicted_price_eur_mwh": 159.244,
-          "negative_probability": 0.00148,
-          "p10": 123.157,
-          "p90": 202.24
+          "predicted_price_eur_mwh": 154.824,
+          "negative_probability": 0.00112,
+          "p10": 122.695,
+          "p90": 193.496
         },
         {
           "timestamp_utc": "2026-12-17T18:00:00Z",
-          "predicted_price_eur_mwh": 152.243,
-          "negative_probability": 0.00207,
-          "p10": 117.798,
-          "p90": 188.421
+          "predicted_price_eur_mwh": 147.832,
+          "negative_probability": 0.00161,
+          "p10": 117.167,
+          "p90": 179.341
         },
         {
           "timestamp_utc": "2026-12-17T19:00:00Z",
-          "predicted_price_eur_mwh": 143.756,
-          "negative_probability": 0.00305,
-          "p10": 111.57,
-          "p90": 175.202
+          "predicted_price_eur_mwh": 140.154,
+          "negative_probability": 0.00233,
+          "p10": 111.761,
+          "p90": 167.536
         },
         {
           "timestamp_utc": "2026-12-17T20:00:00Z",
-          "predicted_price_eur_mwh": 142.003,
-          "negative_probability": 0.00367,
-          "p10": 110.357,
-          "p90": 170.743
+          "predicted_price_eur_mwh": 136.887,
+          "negative_probability": 0.00292,
+          "p10": 109.32,
+          "p90": 162.897
         },
         {
           "timestamp_utc": "2026-12-17T21:00:00Z",
-          "predicted_price_eur_mwh": 137.189,
-          "negative_probability": 0.00499,
-          "p10": 106.747,
-          "p90": 164.461
+          "predicted_price_eur_mwh": 134.523,
+          "negative_probability": 0.00356,
+          "p10": 107.647,
+          "p90": 158.822
         },
         {
           "timestamp_utc": "2026-12-17T22:00:00Z",
-          "predicted_price_eur_mwh": 133.839,
-          "negative_probability": 0.00626,
-          "p10": 104.149,
-          "p90": 159.598
+          "predicted_price_eur_mwh": 130.01,
+          "negative_probability": 0.00423,
+          "p10": 104.426,
+          "p90": 153.296
         },
         {
           "timestamp_utc": "2026-12-17T23:00:00Z",
-          "predicted_price_eur_mwh": 130.723,
-          "negative_probability": 0.00735,
-          "p10": 101.772,
-          "p90": 156.051
+          "predicted_price_eur_mwh": 126.57,
+          "negative_probability": 0.0047,
+          "p10": 100.949,
+          "p90": 149.174
         },
         {
           "timestamp_utc": "2026-12-18T00:00:00Z",
-          "predicted_price_eur_mwh": 125.403,
-          "negative_probability": 0.00854,
-          "p10": 97.462,
-          "p90": 150.946
+          "predicted_price_eur_mwh": 122.922,
+          "negative_probability": 0.00512,
+          "p10": 98.262,
+          "p90": 145.057
         },
         {
           "timestamp_utc": "2026-12-18T01:00:00Z",
-          "predicted_price_eur_mwh": 126.746,
-          "negative_probability": 0.00873,
-          "p10": 98.48,
-          "p90": 150.975
+          "predicted_price_eur_mwh": 120.965,
+          "negative_probability": 0.00505,
+          "p10": 96.2,
+          "p90": 142.031
         },
         {
           "timestamp_utc": "2026-12-18T02:00:00Z",
-          "predicted_price_eur_mwh": 123.67,
-          "negative_probability": 0.00976,
-          "p10": 96.027,
-          "p90": 146.89
+          "predicted_price_eur_mwh": 117.767,
+          "negative_probability": 0.00543,
+          "p10": 93.928,
+          "p90": 137.854
         },
         {
           "timestamp_utc": "2026-12-18T03:00:00Z",
-          "predicted_price_eur_mwh": 121.358,
-          "negative_probability": 0.01099,
-          "p10": 94.78,
-          "p90": 144.218
+          "predicted_price_eur_mwh": 118.342,
+          "negative_probability": 0.00495,
+          "p10": 94.776,
+          "p90": 137.3
         },
         {
           "timestamp_utc": "2026-12-18T04:00:00Z",
-          "predicted_price_eur_mwh": 120.286,
-          "negative_probability": 0.01044,
-          "p10": 94.225,
-          "p90": 141.94
+          "predicted_price_eur_mwh": 118.487,
+          "negative_probability": 0.00441,
+          "p10": 95.066,
+          "p90": 137.545
         },
         {
           "timestamp_utc": "2026-12-18T05:00:00Z",
-          "predicted_price_eur_mwh": 120.646,
-          "negative_probability": 0.0093,
-          "p10": 96.886,
-          "p90": 143.633
+          "predicted_price_eur_mwh": 120.286,
+          "negative_probability": 0.00365,
+          "p10": 97.13,
+          "p90": 139.692
         },
         {
           "timestamp_utc": "2026-12-18T06:00:00Z",
-          "predicted_price_eur_mwh": 119.022,
-          "negative_probability": 0.00651,
-          "p10": 91.858,
-          "p90": 145.1
+          "predicted_price_eur_mwh": 123.982,
+          "negative_probability": 0.00298,
+          "p10": 100.797,
+          "p90": 144.629
         },
         {
           "timestamp_utc": "2026-12-18T07:00:00Z",
-          "predicted_price_eur_mwh": 126.112,
-          "negative_probability": 0.00447,
-          "p10": 98.062,
-          "p90": 154.738
+          "predicted_price_eur_mwh": 126.588,
+          "negative_probability": 0.00243,
+          "p10": 101.726,
+          "p90": 153.053
         },
         {
           "timestamp_utc": "2026-12-18T08:00:00Z",
-          "predicted_price_eur_mwh": 135.99,
-          "negative_probability": 0.00346,
-          "p10": 106.71,
-          "p90": 167.01
+          "predicted_price_eur_mwh": 135.668,
+          "negative_probability": 0.00203,
+          "p10": 109.177,
+          "p90": 162.011
         },
         {
           "timestamp_utc": "2026-12-18T09:00:00Z",
-          "predicted_price_eur_mwh": 139.714,
-          "negative_probability": 0.00316,
-          "p10": 108.985,
-          "p90": 173.059
+          "predicted_price_eur_mwh": 137.786,
+          "negative_probability": 0.00207,
+          "p10": 110.813,
+          "p90": 165.548
         },
         {
           "timestamp_utc": "2026-12-18T10:00:00Z",
-          "predicted_price_eur_mwh": 142.001,
-          "negative_probability": 0.00372,
-          "p10": 112.011,
-          "p90": 174.514
+          "predicted_price_eur_mwh": 136.551,
+          "negative_probability": 0.00289,
+          "p10": 110.705,
+          "p90": 164.822
         },
         {
           "timestamp_utc": "2026-12-18T11:00:00Z",
-          "predicted_price_eur_mwh": 135.088,
-          "negative_probability": 0.00518,
-          "p10": 104.184,
-          "p90": 167.342
+          "predicted_price_eur_mwh": 131.042,
+          "negative_probability": 0.00364,
+          "p10": 104.379,
+          "p90": 159.859
         },
         {
           "timestamp_utc": "2026-12-18T12:00:00Z",
-          "predicted_price_eur_mwh": 137.84,
-          "negative_probability": 0.00626,
-          "p10": 108.404,
-          "p90": 168.184
+          "predicted_price_eur_mwh": 136.258,
+          "negative_probability": 0.00386,
+          "p10": 110.72,
+          "p90": 163.696
         },
         {
           "timestamp_utc": "2026-12-18T13:00:00Z",
-          "predicted_price_eur_mwh": 136.484,
-          "negative_probability": 0.00765,
-          "p10": 107.239,
-          "p90": 166.509
+          "predicted_price_eur_mwh": 133.652,
+          "negative_probability": 0.00428,
+          "p10": 107.539,
+          "p90": 159.876
         },
         {
           "timestamp_utc": "2026-12-18T14:00:00Z",
-          "predicted_price_eur_mwh": 140.717,
-          "negative_probability": 0.00524,
-          "p10": 110.617,
-          "p90": 171.824
+          "predicted_price_eur_mwh": 139.702,
+          "negative_probability": 0.00307,
+          "p10": 112.587,
+          "p90": 168.108
         },
         {
           "timestamp_utc": "2026-12-18T15:00:00Z",
-          "predicted_price_eur_mwh": 143.694,
-          "negative_probability": 0.0028,
-          "p10": 112.246,
-          "p90": 177.993
+          "predicted_price_eur_mwh": 144.959,
+          "negative_probability": 0.00202,
+          "p10": 116.903,
+          "p90": 176.089
         },
         {
           "timestamp_utc": "2026-12-18T16:00:00Z",
-          "predicted_price_eur_mwh": 145.528,
-          "negative_probability": 0.00215,
-          "p10": 113.537,
-          "p90": 180.651
+          "predicted_price_eur_mwh": 146.814,
+          "negative_probability": 0.00147,
+          "p10": 118.279,
+          "p90": 178.221
         },
         {
           "timestamp_utc": "2026-12-18T17:00:00Z",
-          "predicted_price_eur_mwh": 141.663,
-          "negative_probability": 0.0022,
-          "p10": 110.597,
-          "p90": 173.955
+          "predicted_price_eur_mwh": 140.257,
+          "negative_probability": 0.00163,
+          "p10": 111.974,
+          "p90": 169.906
         },
         {
           "timestamp_utc": "2026-12-18T18:00:00Z",
-          "predicted_price_eur_mwh": 136.327,
-          "negative_probability": 0.0025,
-          "p10": 107.023,
-          "p90": 164.45
+          "predicted_price_eur_mwh": 139.632,
+          "negative_probability": 0.00158,
+          "p10": 112.125,
+          "p90": 165.728
         },
         {
           "timestamp_utc": "2026-12-18T19:00:00Z",
-          "predicted_price_eur_mwh": 131.596,
-          "negative_probability": 0.00319,
-          "p10": 103.39,
-          "p90": 157.644
+          "predicted_price_eur_mwh": 135.591,
+          "negative_probability": 0.0019,
+          "p10": 108.747,
+          "p90": 159.923
         },
         {
           "timestamp_utc": "2026-12-18T20:00:00Z",
-          "predicted_price_eur_mwh": 126.635,
-          "negative_probability": 0.00417,
-          "p10": 99.473,
-          "p90": 151.175
+          "predicted_price_eur_mwh": 131.255,
+          "negative_probability": 0.00229,
+          "p10": 105.118,
+          "p90": 154.208
         },
         {
           "timestamp_utc": "2026-12-18T21:00:00Z",
-          "predicted_price_eur_mwh": 120.6,
-          "negative_probability": 0.00593,
-          "p10": 93.981,
-          "p90": 143.782
+          "predicted_price_eur_mwh": 127.082,
+          "negative_probability": 0.00322,
+          "p10": 101.685,
+          "p90": 148.912
         },
         {
           "timestamp_utc": "2026-12-18T22:00:00Z",
-          "predicted_price_eur_mwh": 112.829,
-          "negative_probability": 0.00973,
-          "p10": 87.708,
-          "p90": 137.852
+          "predicted_price_eur_mwh": 123.268,
+          "negative_probability": 0.00465,
+          "p10": 98.482,
+          "p90": 144.582
         },
         {
           "timestamp_utc": "2026-12-18T23:00:00Z",
-          "predicted_price_eur_mwh": 119.493,
-          "negative_probability": 0.00892,
-          "p10": 89.425,
-          "p90": 141.905
+          "predicted_price_eur_mwh": 125.163,
+          "negative_probability": 0.00426,
+          "p10": 99.296,
+          "p90": 146.305
         },
         {
           "timestamp_utc": "2026-12-19T00:00:00Z",
-          "predicted_price_eur_mwh": 102.804,
-          "negative_probability": 0.02071,
-          "p10": 69.815,
-          "p90": 127.825
+          "predicted_price_eur_mwh": 114.056,
+          "negative_probability": 0.00799,
+          "p10": 88.481,
+          "p90": 135.783
         },
         {
           "timestamp_utc": "2026-12-19T01:00:00Z",
-          "predicted_price_eur_mwh": 96.738,
-          "negative_probability": 0.03538,
-          "p10": 58.845,
-          "p90": 123.381
+          "predicted_price_eur_mwh": 109.151,
+          "negative_probability": 0.01114,
+          "p10": 81.238,
+          "p90": 131.358
         },
         {
           "timestamp_utc": "2026-12-19T02:00:00Z",
-          "predicted_price_eur_mwh": 91.196,
-          "negative_probability": 0.05879,
-          "p10": 49.459,
-          "p90": 119.139
+          "predicted_price_eur_mwh": 104.45,
+          "negative_probability": 0.01632,
+          "p10": 74.246,
+          "p90": 126.384
         },
         {
           "timestamp_utc": "2026-12-19T03:00:00Z",
-          "predicted_price_eur_mwh": 86.501,
-          "negative_probability": 0.07969,
-          "p10": 41.809,
-          "p90": 115.92
+          "predicted_price_eur_mwh": 95.859,
+          "negative_probability": 0.02487,
+          "p10": 64.045,
+          "p90": 120.409
         },
         {
           "timestamp_utc": "2026-12-19T04:00:00Z",
-          "predicted_price_eur_mwh": 82.238,
-          "negative_probability": 0.09234,
-          "p10": 37.818,
-          "p90": 113.311
+          "predicted_price_eur_mwh": 98.247,
+          "negative_probability": 0.02157,
+          "p10": 65.023,
+          "p90": 122.523
         },
         {
           "timestamp_utc": "2026-12-19T05:00:00Z",
-          "predicted_price_eur_mwh": 81.877,
-          "negative_probability": 0.0676,
-          "p10": 38.403,
-          "p90": 120.729
+          "predicted_price_eur_mwh": 91.43,
+          "negative_probability": 0.01946,
+          "p10": 57.847,
+          "p90": 125.586
         },
         {
           "timestamp_utc": "2026-12-19T06:00:00Z",
-          "predicted_price_eur_mwh": 86.675,
-          "negative_probability": 0.05048,
-          "p10": 45.782,
-          "p90": 119.302
+          "predicted_price_eur_mwh": 98.183,
+          "negative_probability": 0.01731,
+          "p10": 65.954,
+          "p90": 124.417
         },
         {
           "timestamp_utc": "2026-12-19T07:00:00Z",
-          "predicted_price_eur_mwh": 84.416,
-          "negative_probability": 0.04046,
-          "p10": 45.261,
-          "p90": 124.102
+          "predicted_price_eur_mwh": 98.651,
+          "negative_probability": 0.01549,
+          "p10": 65.142,
+          "p90": 125.384
         },
         {
           "timestamp_utc": "2026-12-19T08:00:00Z",
-          "predicted_price_eur_mwh": 87.519,
-          "negative_probability": 0.02868,
-          "p10": 49.124,
-          "p90": 126.188
+          "predicted_price_eur_mwh": 100.204,
+          "negative_probability": 0.01285,
+          "p10": 66.882,
+          "p90": 127.271
         },
         {
           "timestamp_utc": "2026-12-19T09:00:00Z",
-          "predicted_price_eur_mwh": 95.897,
-          "negative_probability": 0.01942,
-          "p10": 58.857,
-          "p90": 128.977
+          "predicted_price_eur_mwh": 101.52,
+          "negative_probability": 0.01072,
+          "p10": 68.688,
+          "p90": 129.536
         },
         {
           "timestamp_utc": "2026-12-19T10:00:00Z",
-          "predicted_price_eur_mwh": 91.346,
-          "negative_probability": 0.01984,
-          "p10": 55.656,
-          "p90": 128.202
+          "predicted_price_eur_mwh": 94.751,
+          "negative_probability": 0.01114,
+          "p10": 63.575,
+          "p90": 128.084
         },
         {
           "timestamp_utc": "2026-12-19T11:00:00Z",
-          "predicted_price_eur_mwh": 92.327,
-          "negative_probability": 0.01949,
-          "p10": 56.755,
-          "p90": 129.258
+          "predicted_price_eur_mwh": 97.313,
+          "negative_probability": 0.00951,
+          "p10": 66.685,
+          "p90": 131.046
         },
         {
           "timestamp_utc": "2026-12-19T12:00:00Z",
-          "predicted_price_eur_mwh": 99.62,
-          "negative_probability": 0.01531,
-          "p10": 63.784,
-          "p90": 132.82
+          "predicted_price_eur_mwh": 103.86,
+          "negative_probability": 0.00703,
+          "p10": 72.558,
+          "p90": 134.314
         },
         {
           "timestamp_utc": "2026-12-19T13:00:00Z",
-          "predicted_price_eur_mwh": 100.565,
-          "negative_probability": 0.01548,
-          "p10": 65.862,
-          "p90": 132.614
+          "predicted_price_eur_mwh": 105.58,
+          "negative_probability": 0.00713,
+          "p10": 75.669,
+          "p90": 134.522
         },
         {
           "timestamp_utc": "2026-12-19T14:00:00Z",
-          "predicted_price_eur_mwh": 104.036,
-          "negative_probability": 0.01628,
-          "p10": 72.327,
-          "p90": 134.148
+          "predicted_price_eur_mwh": 108.942,
+          "negative_probability": 0.00786,
+          "p10": 82.124,
+          "p90": 135.726
         },
         {
           "timestamp_utc": "2026-12-19T15:00:00Z",
-          "predicted_price_eur_mwh": 97.335,
-          "negative_probability": 0.01172,
-          "p10": 62.846,
-          "p90": 137.353
+          "predicted_price_eur_mwh": 114.238,
+          "negative_probability": 0.00549,
+          "p10": 85.998,
+          "p90": 138.539
         },
         {
           "timestamp_utc": "2026-12-19T16:00:00Z",
-          "predicted_price_eur_mwh": 106.746,
-          "negative_probability": 0.00799,
-          "p10": 73.858,
-          "p90": 137.902
+          "predicted_price_eur_mwh": 111.993,
+          "negative_probability": 0.00504,
+          "p10": 83.772,
+          "p90": 140.128
         },
         {
           "timestamp_utc": "2026-12-19T17:00:00Z",
-          "predicted_price_eur_mwh": 101.241,
-          "negative_probability": 0.00792,
-          "p10": 69.399,
-          "p90": 138.156
+          "predicted_price_eur_mwh": 118.072,
+          "negative_probability": 0.00369,
+          "p10": 91.307,
+          "p90": 141.584
         },
         {
           "timestamp_utc": "2026-12-19T18:00:00Z",
-          "predicted_price_eur_mwh": 106.17,
-          "negative_probability": 0.00742,
-          "p10": 76.123,
-          "p90": 136.093
+          "predicted_price_eur_mwh": 111.906,
+          "negative_probability": 0.00462,
+          "p10": 86.006,
+          "p90": 139.271
         },
         {
           "timestamp_utc": "2026-12-19T19:00:00Z",
-          "predicted_price_eur_mwh": 109.368,
-          "negative_probability": 0.00725,
-          "p10": 78.854,
-          "p90": 137.394
+          "predicted_price_eur_mwh": 115.162,
+          "negative_probability": 0.00411,
+          "p10": 89.14,
+          "p90": 141.151
         },
         {
           "timestamp_utc": "2026-12-19T20:00:00Z",
-          "predicted_price_eur_mwh": 107.591,
-          "negative_probability": 0.00814,
-          "p10": 76.146,
-          "p90": 134.904
+          "predicted_price_eur_mwh": 111.302,
+          "negative_probability": 0.00493,
+          "p10": 84.467,
+          "p90": 136.624
         },
         {
           "timestamp_utc": "2026-12-19T21:00:00Z",
-          "predicted_price_eur_mwh": 103.379,
-          "negative_probability": 0.01463,
-          "p10": 69.411,
-          "p90": 129.429
+          "predicted_price_eur_mwh": 110.659,
+          "negative_probability": 0.00692,
+          "p10": 81.549,
+          "p90": 133.945
         },
         {
           "timestamp_utc": "2026-12-19T22:00:00Z",
-          "predicted_price_eur_mwh": 99.444,
-          "negative_probability": 0.02578,
-          "p10": 61.226,
-          "p90": 125.873
+          "predicted_price_eur_mwh": 105.637,
+          "negative_probability": 0.01235,
+          "p10": 74.184,
+          "p90": 128.244
         },
         {
           "timestamp_utc": "2026-12-19T23:00:00Z",
-          "predicted_price_eur_mwh": 96.879,
-          "negative_probability": 0.03914,
-          "p10": 55.224,
-          "p90": 123.713
+          "predicted_price_eur_mwh": 100.097,
+          "negative_probability": 0.01999,
+          "p10": 64.935,
+          "p90": 123.684
         },
         {
           "timestamp_utc": "2026-12-20T00:00:00Z",
-          "predicted_price_eur_mwh": 89.317,
-          "negative_probability": 0.07462,
-          "p10": 46.313,
-          "p90": 121.174
+          "predicted_price_eur_mwh": 91.761,
+          "negative_probability": 0.03745,
+          "p10": 55.497,
+          "p90": 121.215
         },
         {
           "timestamp_utc": "2026-12-20T01:00:00Z",
-          "predicted_price_eur_mwh": 87.808,
-          "negative_probability": 0.09026,
-          "p10": 43.715,
-          "p90": 119.749
+          "predicted_price_eur_mwh": 89.956,
+          "negative_probability": 0.04618,
+          "p10": 51.403,
+          "p90": 119.584
         },
         {
           "timestamp_utc": "2026-12-20T02:00:00Z",
-          "predicted_price_eur_mwh": 86.589,
-          "negative_probability": 0.10714,
-          "p10": 41.343,
-          "p90": 118.293
+          "predicted_price_eur_mwh": 87.903,
+          "negative_probability": 0.05811,
+          "p10": 47.551,
+          "p90": 117.633
         },
         {
           "timestamp_utc": "2026-12-20T03:00:00Z",
-          "predicted_price_eur_mwh": 92.04,
-          "negative_probability": 0.08722,
-          "p10": 45.827,
-          "p90": 120.747
+          "predicted_price_eur_mwh": 93.49,
+          "negative_probability": 0.04996,
+          "p10": 51.806,
+          "p90": 120.02
         },
         {
           "timestamp_utc": "2026-12-20T04:00:00Z",
-          "predicted_price_eur_mwh": 89.666,
-          "negative_probability": 0.09885,
-          "p10": 44.948,
-          "p90": 118.187
+          "predicted_price_eur_mwh": 92.711,
+          "negative_probability": 0.05245,
+          "p10": 53.273,
+          "p90": 118.489
         },
         {
           "timestamp_utc": "2026-12-20T05:00:00Z",
-          "predicted_price_eur_mwh": 92.279,
-          "negative_probability": 0.07969,
-          "p10": 50.466,
-          "p90": 120.717
+          "predicted_price_eur_mwh": 95.761,
+          "negative_probability": 0.04134,
+          "p10": 60.02,
+          "p90": 120.817
         },
         {
           "timestamp_utc": "2026-12-20T06:00:00Z",
-          "predicted_price_eur_mwh": 95.646,
-          "negative_probability": 0.05524,
-          "p10": 58.216,
-          "p90": 123.408
+          "predicted_price_eur_mwh": 99.567,
+          "negative_probability": 0.03136,
+          "p10": 67.98,
+          "p90": 123.779
         },
         {
           "timestamp_utc": "2026-12-20T07:00:00Z",
-          "predicted_price_eur_mwh": 103.116,
-          "negative_probability": 0.03723,
-          "p10": 68.931,
-          "p90": 130.384
+          "predicted_price_eur_mwh": 104.918,
+          "negative_probability": 0.02472,
+          "p10": 76.161,
+          "p90": 128.684
         },
         {
           "timestamp_utc": "2026-12-20T08:00:00Z",
-          "predicted_price_eur_mwh": 99.913,
-          "negative_probability": 0.03374,
-          "p10": 67.57,
-          "p90": 131.841
+          "predicted_price_eur_mwh": 108.98,
+          "negative_probability": 0.01984,
+          "p10": 81.638,
+          "p90": 132.822
         },
         {
           "timestamp_utc": "2026-12-20T09:00:00Z",
-          "predicted_price_eur_mwh": 114.804,
-          "negative_probability": 0.01904,
-          "p10": 83.443,
-          "p90": 141.493
+          "predicted_price_eur_mwh": 112.077,
+          "negative_probability": 0.01687,
+          "p10": 85.135,
+          "p90": 136.228
         },
         {
           "timestamp_utc": "2026-12-20T10:00:00Z",
-          "predicted_price_eur_mwh": 108.451,
-          "negative_probability": 0.0214,
-          "p10": 78.493,
-          "p90": 139.593
+          "predicted_price_eur_mwh": 106.32,
+          "negative_probability": 0.01645,
+          "p10": 78.499,
+          "p90": 134.898
         },
         {
           "timestamp_utc": "2026-12-20T11:00:00Z",
-          "predicted_price_eur_mwh": 122.32,
-          "negative_probability": 0.01425,
-          "p10": 92.186,
-          "p90": 149.649
+          "predicted_price_eur_mwh": 118.087,
+          "negative_probability": 0.01192,
+          "p10": 90.346,
+          "p90": 142.737
         },
         {
           "timestamp_utc": "2026-12-20T12:00:00Z",
-          "predicted_price_eur_mwh": 126.88,
-          "negative_probability": 0.01154,
-          "p10": 96.856,
-          "p90": 154.879
+          "predicted_price_eur_mwh": 119.572,
+          "negative_probability": 0.01164,
+          "p10": 93.676,
+          "p90": 145.054
         },
         {
           "timestamp_utc": "2026-12-20T13:00:00Z",
-          "predicted_price_eur_mwh": 133.201,
-          "negative_probability": 0.00774,
-          "p10": 102.874,
-          "p90": 162.952
+          "predicted_price_eur_mwh": 124.664,
+          "negative_probability": 0.00811,
+          "p10": 97.798,
+          "p90": 149.501
         },
         {
           "timestamp_utc": "2026-12-20T14:00:00Z",
-          "predicted_price_eur_mwh": 140.259,
-          "negative_probability": 0.00497,
-          "p10": 108.935,
-          "p90": 173.267
+          "predicted_price_eur_mwh": 130.956,
+          "negative_probability": 0.005,
+          "p10": 102.934,
+          "p90": 157.475
         },
         {
           "timestamp_utc": "2026-12-20T15:00:00Z",
-          "predicted_price_eur_mwh": 145.913,
-          "negative_probability": 0.00303,
-          "p10": 113.956,
-          "p90": 181.708
+          "predicted_price_eur_mwh": 137.107,
+          "negative_probability": 0.00279,
+          "p10": 108.695,
+          "p90": 166.007
         },
         {
           "timestamp_utc": "2026-12-20T16:00:00Z",
-          "predicted_price_eur_mwh": 147.146,
-          "negative_probability": 0.00212,
-          "p10": 115.139,
-          "p90": 182.558
+          "predicted_price_eur_mwh": 140.375,
+          "negative_probability": 0.00183,
+          "p10": 112.016,
+          "p90": 170.012
         },
         {
           "timestamp_utc": "2026-12-20T17:00:00Z",
-          "predicted_price_eur_mwh": 133.951,
-          "negative_probability": 0.00421,
-          "p10": 105.182,
-          "p90": 166.834
+          "predicted_price_eur_mwh": 130.879,
+          "negative_probability": 0.00304,
+          "p10": 105.462,
+          "p90": 161.419
         },
         {
           "timestamp_utc": "2026-12-20T18:00:00Z",
-          "predicted_price_eur_mwh": 138.897,
-          "negative_probability": 0.00288,
-          "p10": 107.618,
-          "p90": 167.196
+          "predicted_price_eur_mwh": 137.03,
+          "negative_probability": 0.00187,
+          "p10": 107.695,
+          "p90": 163.36
         },
         {
           "timestamp_utc": "2026-12-20T19:00:00Z",
-          "predicted_price_eur_mwh": 128.2,
-          "negative_probability": 0.00496,
-          "p10": 98.752,
-          "p90": 156.189
+          "predicted_price_eur_mwh": 128.471,
+          "negative_probability": 0.00299,
+          "p10": 101.09,
+          "p90": 154.412
         },
         {
           "timestamp_utc": "2026-12-20T20:00:00Z",
-          "predicted_price_eur_mwh": 132.848,
-          "negative_probability": 0.00462,
-          "p10": 102.505,
-          "p90": 157.769
+          "predicted_price_eur_mwh": 132.536,
+          "negative_probability": 0.00305,
+          "p10": 104.707,
+          "p90": 155.505
         },
         {
           "timestamp_utc": "2026-12-20T21:00:00Z",
-          "predicted_price_eur_mwh": 117.667,
-          "negative_probability": 0.00951,
-          "p10": 91.36,
-          "p90": 145.3
+          "predicted_price_eur_mwh": 129.378,
+          "negative_probability": 0.0033,
+          "p10": 100.985,
+          "p90": 150.643
         },
         {
           "timestamp_utc": "2026-12-20T22:00:00Z",
-          "predicted_price_eur_mwh": 119.12,
-          "negative_probability": 0.00874,
-          "p10": 89.609,
-          "p90": 144.213
+          "predicted_price_eur_mwh": 120.173,
+          "negative_probability": 0.00587,
+          "p10": 93.604,
+          "p90": 142.723
         },
         {
           "timestamp_utc": "2026-12-20T23:00:00Z",
-          "predicted_price_eur_mwh": 122.318,
-          "negative_probability": 0.00684,
-          "p10": 91.971,
-          "p90": 143.787
+          "predicted_price_eur_mwh": 124.491,
+          "negative_probability": 0.00454,
+          "p10": 96.488,
+          "p90": 144.237
         },
         {
           "timestamp_utc": "2026-12-21T00:00:00Z",
-          "predicted_price_eur_mwh": 118.959,
-          "negative_probability": 0.00931,
-          "p10": 87.166,
-          "p90": 139.54
+          "predicted_price_eur_mwh": 116.452,
+          "negative_probability": 0.01122,
+          "p10": 89.785,
+          "p90": 135.386
         },
         {
           "timestamp_utc": "2026-12-21T01:00:00Z",
-          "predicted_price_eur_mwh": 104.675,
-          "negative_probability": 0.02514,
-          "p10": 73.925,
-          "p90": 128.543
+          "predicted_price_eur_mwh": 113.714,
+          "negative_probability": 0.01421,
+          "p10": 86.93,
+          "p90": 133.214
         },
         {
           "timestamp_utc": "2026-12-21T02:00:00Z",
-          "predicted_price_eur_mwh": 105.133,
-          "negative_probability": 0.02501,
-          "p10": 75.174,
-          "p90": 129.518
+          "predicted_price_eur_mwh": 104.053,
+          "negative_probability": 0.02088,
+          "p10": 75.905,
+          "p90": 126.0
         },
         {
           "timestamp_utc": "2026-12-21T03:00:00Z",
-          "predicted_price_eur_mwh": 111.845,
-          "negative_probability": 0.02714,
-          "p10": 82.39,
-          "p90": 135.215
+          "predicted_price_eur_mwh": 108.206,
+          "negative_probability": 0.02641,
+          "p10": 81.325,
+          "p90": 128.625
         },
         {
           "timestamp_utc": "2026-12-21T04:00:00Z",
-          "predicted_price_eur_mwh": 123.236,
-          "negative_probability": 0.01606,
-          "p10": 93.034,
-          "p90": 150.438
+          "predicted_price_eur_mwh": 116.664,
+          "negative_probability": 0.01644,
+          "p10": 89.452,
+          "p90": 140.078
         },
         {
           "timestamp_utc": "2026-12-21T05:00:00Z",
-          "predicted_price_eur_mwh": 115.896,
-          "negative_probability": 0.02208,
-          "p10": 86.379,
-          "p90": 141.839
+          "predicted_price_eur_mwh": 111.09,
+          "negative_probability": 0.0191,
+          "p10": 83.733,
+          "p90": 133.383
         },
         {
           "timestamp_utc": "2026-12-21T06:00:00Z",
-          "predicted_price_eur_mwh": 121.773,
-          "negative_probability": 0.02335,
-          "p10": 92.764,
-          "p90": 147.865
+          "predicted_price_eur_mwh": 115.489,
+          "negative_probability": 0.01929,
+          "p10": 88.918,
+          "p90": 137.444
         },
         {
           "timestamp_utc": "2026-12-21T07:00:00Z",
-          "predicted_price_eur_mwh": 129.822,
-          "negative_probability": 0.01859,
-          "p10": 99.629,
-          "p90": 160.468
+          "predicted_price_eur_mwh": 120.415,
+          "negative_probability": 0.01453,
+          "p10": 94.407,
+          "p90": 144.434
         },
         {
           "timestamp_utc": "2026-12-21T08:00:00Z",
-          "predicted_price_eur_mwh": 145.768,
-          "negative_probability": 0.00983,
-          "p10": 110.405,
-          "p90": 187.475
+          "predicted_price_eur_mwh": 130.29,
+          "negative_probability": 0.0116,
+          "p10": 102.191,
+          "p90": 158.78
         },
         {
           "timestamp_utc": "2026-12-21T09:00:00Z",
-          "predicted_price_eur_mwh": 149.29,
-          "negative_probability": 0.00998,
-          "p10": 112.167,
-          "p90": 194.235
+          "predicted_price_eur_mwh": 131.813,
+          "negative_probability": 0.01281,
+          "p10": 103.895,
+          "p90": 161.234
         },
         {
           "timestamp_utc": "2026-12-21T10:00:00Z",
-          "predicted_price_eur_mwh": 148.686,
-          "negative_probability": 0.01237,
-          "p10": 112.136,
-          "p90": 191.468
+          "predicted_price_eur_mwh": 133.364,
+          "negative_probability": 0.01377,
+          "p10": 105.625,
+          "p90": 163.284
         },
         {
           "timestamp_utc": "2026-12-21T11:00:00Z",
-          "predicted_price_eur_mwh": 153.638,
-          "negative_probability": 0.00867,
-          "p10": 116.522,
-          "p90": 201.099
+          "predicted_price_eur_mwh": 134.121,
+          "negative_probability": 0.01409,
+          "p10": 107.064,
+          "p90": 164.512
         },
         {
           "timestamp_utc": "2026-12-21T12:00:00Z",
-          "predicted_price_eur_mwh": 156.001,
-          "negative_probability": 0.00694,
-          "p10": 118.615,
-          "p90": 204.248
+          "predicted_price_eur_mwh": 139.784,
+          "negative_probability": 0.00969,
+          "p10": 110.442,
+          "p90": 175.498
         },
         {
           "timestamp_utc": "2026-12-21T13:00:00Z",
-          "predicted_price_eur_mwh": 160.669,
-          "negative_probability": 0.00493,
-          "p10": 122.524,
-          "p90": 210.556
+          "predicted_price_eur_mwh": 143.209,
+          "negative_probability": 0.00834,
+          "p10": 114.344,
+          "p90": 178.914
         },
         {
           "timestamp_utc": "2026-12-21T14:00:00Z",
-          "predicted_price_eur_mwh": 168.151,
-          "negative_probability": 0.00293,
-          "p10": 128.021,
-          "p90": 223.105
+          "predicted_price_eur_mwh": 153.581,
+          "negative_probability": 0.00381,
+          "p10": 121.365,
+          "p90": 197.421
         },
         {
           "timestamp_utc": "2026-12-21T15:00:00Z",
-          "predicted_price_eur_mwh": 174.717,
-          "negative_probability": 0.00169,
-          "p10": 132.607,
-          "p90": 234.829
+          "predicted_price_eur_mwh": 159.638,
+          "negative_probability": 0.00216,
+          "p10": 125.892,
+          "p90": 208.172
         },
         {
           "timestamp_utc": "2026-12-21T16:00:00Z",
-          "predicted_price_eur_mwh": 173.538,
-          "negative_probability": 0.00142,
-          "p10": 131.887,
-          "p90": 232.558
+          "predicted_price_eur_mwh": 160.068,
+          "negative_probability": 0.00164,
+          "p10": 126.062,
+          "p90": 208.225
         },
         {
           "timestamp_utc": "2026-12-21T17:00:00Z",
-          "predicted_price_eur_mwh": 165.46,
-          "negative_probability": 0.00169,
-          "p10": 126.425,
-          "p90": 217.343
+          "predicted_price_eur_mwh": 153.812,
+          "negative_probability": 0.00175,
+          "p10": 121.382,
+          "p90": 195.972
         },
         {
           "timestamp_utc": "2026-12-21T18:00:00Z",
-          "predicted_price_eur_mwh": 152.907,
-          "negative_probability": 0.00251,
-          "p10": 118.691,
-          "p90": 193.753
+          "predicted_price_eur_mwh": 144.067,
+          "negative_probability": 0.0022,
+          "p10": 114.69,
+          "p90": 177.778
         },
         {
           "timestamp_utc": "2026-12-21T19:00:00Z",
-          "predicted_price_eur_mwh": 144.687,
-          "negative_probability": 0.00375,
-          "p10": 111.343,
-          "p90": 178.26
+          "predicted_price_eur_mwh": 136.144,
+          "negative_probability": 0.00316,
+          "p10": 107.945,
+          "p90": 164.161
         },
         {
           "timestamp_utc": "2026-12-21T20:00:00Z",
-          "predicted_price_eur_mwh": 135.329,
-          "negative_probability": 0.00517,
-          "p10": 106.998,
-          "p90": 163.969
+          "predicted_price_eur_mwh": 129.605,
+          "negative_probability": 0.0043,
+          "p10": 102.771,
+          "p90": 154.028
         },
         {
           "timestamp_utc": "2026-12-21T21:00:00Z",
-          "predicted_price_eur_mwh": 127.707,
-          "negative_probability": 0.00859,
-          "p10": 100.977,
-          "p90": 151.489
+          "predicted_price_eur_mwh": 124.475,
+          "negative_probability": 0.00571,
+          "p10": 98.232,
+          "p90": 146.268
         },
         {
           "timestamp_utc": "2026-12-21T22:00:00Z",
-          "predicted_price_eur_mwh": 119.28,
-          "negative_probability": 0.0157,
-          "p10": 88.925,
-          "p90": 141.31
+          "predicted_price_eur_mwh": 119.475,
+          "negative_probability": 0.00762,
+          "p10": 93.837,
+          "p90": 139.826
         },
         {
           "timestamp_utc": "2026-12-21T23:00:00Z",
-          "predicted_price_eur_mwh": 117.745,
-          "negative_probability": 0.0262,
-          "p10": 89.421,
-          "p90": 140.525
+          "predicted_price_eur_mwh": 117.72,
+          "negative_probability": 0.01,
+          "p10": 94.999,
+          "p90": 136.674
         },
         {
           "timestamp_utc": "2026-12-22T00:00:00Z",
-          "predicted_price_eur_mwh": 112.676,
-          "negative_probability": 0.03683,
-          "p10": 77.207,
-          "p90": 137.643
+          "predicted_price_eur_mwh": 116.401,
+          "negative_probability": 0.01167,
+          "p10": 90.034,
+          "p90": 135.632
+        },
+        {
+          "timestamp_utc": "2026-12-22T01:00:00Z",
+          "predicted_price_eur_mwh": 117.316,
+          "negative_probability": 0.01294,
+          "p10": 89.94,
+          "p90": 136.079
+        },
+        {
+          "timestamp_utc": "2026-12-22T02:00:00Z",
+          "predicted_price_eur_mwh": 119.181,
+          "negative_probability": 0.01408,
+          "p10": 91.182,
+          "p90": 137.719
+        },
+        {
+          "timestamp_utc": "2026-12-22T03:00:00Z",
+          "predicted_price_eur_mwh": 123.518,
+          "negative_probability": 0.01267,
+          "p10": 94.031,
+          "p90": 142.887
+        },
+        {
+          "timestamp_utc": "2026-12-22T04:00:00Z",
+          "predicted_price_eur_mwh": 126.9,
+          "negative_probability": 0.01049,
+          "p10": 98.51,
+          "p90": 148.778
+        },
+        {
+          "timestamp_utc": "2026-12-22T05:00:00Z",
+          "predicted_price_eur_mwh": 130.805,
+          "negative_probability": 0.00869,
+          "p10": 103.541,
+          "p90": 155.388
+        },
+        {
+          "timestamp_utc": "2026-12-22T06:00:00Z",
+          "predicted_price_eur_mwh": 136.208,
+          "negative_probability": 0.00731,
+          "p10": 108.148,
+          "p90": 163.721
+        },
+        {
+          "timestamp_utc": "2026-12-22T07:00:00Z",
+          "predicted_price_eur_mwh": 141.489,
+          "negative_probability": 0.00512,
+          "p10": 110.007,
+          "p90": 172.306
+        },
+        {
+          "timestamp_utc": "2026-12-22T08:00:00Z",
+          "predicted_price_eur_mwh": 144.199,
+          "negative_probability": 0.00572,
+          "p10": 114.21,
+          "p90": 176.32
+        },
+        {
+          "timestamp_utc": "2026-12-22T09:00:00Z",
+          "predicted_price_eur_mwh": 147.973,
+          "negative_probability": 0.00507,
+          "p10": 117.027,
+          "p90": 182.977
+        },
+        {
+          "timestamp_utc": "2026-12-22T10:00:00Z",
+          "predicted_price_eur_mwh": 148.536,
+          "negative_probability": 0.00498,
+          "p10": 117.922,
+          "p90": 186.431
+        },
+        {
+          "timestamp_utc": "2026-12-22T11:00:00Z",
+          "predicted_price_eur_mwh": 149.244,
+          "negative_probability": 0.00476,
+          "p10": 118.32,
+          "p90": 189.789
+        },
+        {
+          "timestamp_utc": "2026-12-22T12:00:00Z",
+          "predicted_price_eur_mwh": 151.655,
+          "negative_probability": 0.00378,
+          "p10": 117.864,
+          "p90": 194.932
+        },
+        {
+          "timestamp_utc": "2026-12-22T13:00:00Z",
+          "predicted_price_eur_mwh": 155.363,
+          "negative_probability": 0.00301,
+          "p10": 121.218,
+          "p90": 202.89
+        },
+        {
+          "timestamp_utc": "2026-12-22T14:00:00Z",
+          "predicted_price_eur_mwh": 161.331,
+          "negative_probability": 0.00249,
+          "p10": 125.873,
+          "p90": 212.431
+        },
+        {
+          "timestamp_utc": "2026-12-22T15:00:00Z",
+          "predicted_price_eur_mwh": 170.429,
+          "negative_probability": 0.00105,
+          "p10": 132.881,
+          "p90": 228.83
+        },
+        {
+          "timestamp_utc": "2026-12-22T16:00:00Z",
+          "predicted_price_eur_mwh": 167.043,
+          "negative_probability": 0.00129,
+          "p10": 130.075,
+          "p90": 219.848
+        },
+        {
+          "timestamp_utc": "2026-12-22T17:00:00Z",
+          "predicted_price_eur_mwh": 163.07,
+          "negative_probability": 0.0011,
+          "p10": 127.749,
+          "p90": 212.98
+        },
+        {
+          "timestamp_utc": "2026-12-22T18:00:00Z",
+          "predicted_price_eur_mwh": 157.269,
+          "negative_probability": 0.00083,
+          "p10": 124.017,
+          "p90": 202.114
+        },
+        {
+          "timestamp_utc": "2026-12-22T19:00:00Z",
+          "predicted_price_eur_mwh": 145.207,
+          "negative_probability": 0.00191,
+          "p10": 114.52,
+          "p90": 178.475
+        },
+        {
+          "timestamp_utc": "2026-12-22T20:00:00Z",
+          "predicted_price_eur_mwh": 139.623,
+          "negative_probability": 0.00223,
+          "p10": 111.049,
+          "p90": 170.328
+        },
+        {
+          "timestamp_utc": "2026-12-22T21:00:00Z",
+          "predicted_price_eur_mwh": 131.642,
+          "negative_probability": 0.00307,
+          "p10": 105.057,
+          "p90": 157.49
+        },
+        {
+          "timestamp_utc": "2026-12-22T22:00:00Z",
+          "predicted_price_eur_mwh": 125.657,
+          "negative_probability": 0.00512,
+          "p10": 99.938,
+          "p90": 146.767
+        },
+        {
+          "timestamp_utc": "2026-12-22T23:00:00Z",
+          "predicted_price_eur_mwh": 122.21,
+          "negative_probability": 0.00635,
+          "p10": 93.025,
+          "p90": 146.59
+        },
+        {
+          "timestamp_utc": "2026-12-23T00:00:00Z",
+          "predicted_price_eur_mwh": 118.089,
+          "negative_probability": 0.01755,
+          "p10": 89.535,
+          "p90": 140.546
         }
       ]
     }
